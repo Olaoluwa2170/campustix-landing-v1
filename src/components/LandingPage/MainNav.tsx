@@ -5,7 +5,7 @@ import { useDiscoverySearchStore, useRegisterStore } from "@/state/store";
 import { PlusIcon } from "@radix-ui/react-icons";
 import { LogIn, LogOut, Menu, Search, X } from "lucide-react";
 import { useState } from "react";
-import { Link, Outlet, useNavigate, useLocation } from "react-router-dom";
+import { Link, Outlet, useLocation, useNavigate } from "react-router-dom";
 // import { ThemeToggle } from "../theme-toggle";
 import { Button } from "../ui/button";
 import { Input } from "../ui/input";
@@ -20,13 +20,11 @@ import {
   DialogHeader,
   DialogTitle
 } from "@/components/ui/dialog";
-import { ROUTE_PATHS } from "@/lib/routes";
 
 const MainNav = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const { name, setName } = useDiscoverySearchStore();
   const role = useRegisterStore((state) => state.register?.role);
-  const navigate = useNavigate();
   const location = useLocation();
   const pathname = location.pathname;
   // console.log(role);
