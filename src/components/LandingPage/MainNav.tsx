@@ -40,7 +40,7 @@ const MainNav = () => {
   return (
     <>
       <nav className="sticky top-0 z-[3] w-full bg-gray-50/80 backdrop-blur-md">
-        <DefaultWidth className='md:max-w-[90vw]'>
+        <DefaultWidth className="md:max-w-[90vw]">
           <div
             className={cn(
               "relative flex w-full items-center justify-between py-5",
@@ -53,27 +53,42 @@ const MainNav = () => {
               className="md:min-w-[100px] relative flex items-center justify-center"
               to={"/"}
             >
-              <img 
-                src="/Campus tix.png" 
+              <img
+                src="/Campus tix.png"
                 alt="Campus Tix Logo"
                 className={cn("h-12 object-contain", {
-                  "md:h-12 xl:h-12 h-8": pathname === "/discover"
+                  "md:h-12 xl:h-12 h-8": pathname === "/discover",
                 })}
                 style={{
-                  width: 'auto',
-                  maxWidth: '100%',
-                  objectPosition: 'center'
+                  width: "auto",
+                  maxWidth: "100%",
+                  objectPosition: "center",
                 }}
               />
             </Link>
 
-           {pathname === "/discover" && <div className="flex-1 md:px-20">
-              <div className="relative">
-                <img src="/ai-star.png" alt="" className="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5" />
-                <Input type="text" placeholder="Search for an event" className="w-full px-10 border-primary-300 rounded-xl focus-visible:ring-0 focus-visible:ring-offset-0 py-6" value={name} onChange={(e) => setName(e.target.value)} />
-                <Search size={20} className="absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400" />
+            {pathname === "/discover" && (
+              <div className="flex-1 md:px-20">
+                <div className="relative">
+                  <img
+                    src="/ai-star.png"
+                    alt=""
+                    className="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5"
+                  />
+                  <Input
+                    type="text"
+                    placeholder="Search for an event"
+                    className="w-full px-10 border-primary-300 rounded-xl focus-visible:ring-0 focus-visible:ring-offset-0 py-6"
+                    value={name}
+                    onChange={(e) => setName(e.target.value)}
+                  />
+                  <Search
+                    size={20}
+                    className="absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400"
+                  />
+                </div>
               </div>
-            </div>}
+            )}
 
             {/* Mobile Menu Button */}
             <button
@@ -81,7 +96,11 @@ const MainNav = () => {
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               aria-label="Toggle menu"
             >
-              {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+              {isMenuOpen ? (
+                <X className="h-6 w-6" />
+              ) : (
+                <Menu className="h-6 w-6" />
+              )}
             </button>
 
             {/* Desktop Navigation */}
@@ -90,7 +109,13 @@ const MainNav = () => {
                 <NavLinks />
               </ul>
               <div className="flex items-center gap-5">
-                <Button variant="outline" className="rounded-xl" onClick={() => navigate(ROUTE_PATHS.LOGIN)}>
+                <Button
+                  variant="outline"
+                  className="rounded-xl"
+                  onClick={() =>
+                    window.open("https://app.campustix.xyz", "_blank")
+                  }
+                >
                   Login
                 </Button>
               </div>
@@ -101,7 +126,7 @@ const MainNav = () => {
               className={cn(
                 "absolute top-full left-0 right-0 bg-gray-50/95 backdrop-blur-md border-t md:hidden",
                 {
-                  "hidden": !isMenuOpen
+                  hidden: !isMenuOpen,
                 }
               )}
             >
@@ -110,7 +135,13 @@ const MainNav = () => {
                   <NavLinks />
                 </ul>
                 <div className="flex flex-col gap-4 pt-4 border-t">
-                  <Button variant="outline" className="rounded-xl w-full" onClick={() => navigate(ROUTE_PATHS.LOGIN)}>
+                  <Button
+                    variant="outline"
+                    className="rounded-xl w-full"
+                    onClick={() =>
+                      window.open("https://app.campustix.xyz", "_blank")
+                    }
+                  >
                     Login
                   </Button>
                 </div>
