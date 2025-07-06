@@ -101,7 +101,7 @@ const Home = () => {
   }
 
   return (
-    <div className="bg-gray-50/80 overflow-x-hidden">
+    <div className="bg-[#f1f5f9] overflow-x-hidden">
       <div className="min-h-[80vh] flex flex-col justify-center py-10 md:py-0 relative">
         <img
           src="/orangeblob.png"
