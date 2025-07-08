@@ -164,7 +164,7 @@ const Home = () => {
             </div>
             <div className="w-full md:w-1/2 px-4 md:px-0">
               <img
-                src="/HeroImage.png"
+                src="/HeroImage.webp"
                 alt="Campus Tix"
                 className="w-full h-auto object-contain"
               />
@@ -276,7 +276,7 @@ const Home = () => {
           </div>
           <div className="w-full md:w-[60%]">
             <img
-              src="/Growth.png"
+              src="/Growth.webp"
               alt="Growth illustration"
               className="w-full md:h-auto"
             />
@@ -302,7 +302,7 @@ const Home = () => {
         />
         <DefaultWidth className="flex items-center justify-between gap-10 md:flex-row flex-col ">
           <img
-            src="customize-ticket.png"
+            src="customize-ticket.webp"
             alt="customize-ticket"
             className="md:w-[40%] w-[80%]"
           />
@@ -370,7 +370,7 @@ const Home = () => {
             </>
           </div>
           <img
-            src="/testimony.png"
+            src="/testimony.webp"
             alt="testimonial"
             className="md:w-[40%] w-[80%]"
           />
