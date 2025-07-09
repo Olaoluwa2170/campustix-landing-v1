@@ -65,21 +65,21 @@ const TopEvents = () => {
         <CarouselContent className="shadow-xl">
           <CarouselItem>
             <img
-              src="/hot4.png"
+              src="/hot4.webp"
               alt=""
               className="w-full md:h-[50vh] h-[40vh] md:object-cover object-cover rounded-xl"
             />
           </CarouselItem>
           <CarouselItem>
             <img
-              src="/hot3.png"
+              src="/hot3.webp"
               alt=""
               className="w-full md:h-[50vh] h-[40vh] md:object-cover object-cover rounded-xl"
             />
           </CarouselItem>
           <CarouselItem>
             <img
-              src="/hot5.png"
+              src="/hot5.webp"
               alt=""
               className="w-full md:h-[50vh] h-[40vh] md:object-cover object-cover rounded-xl"
             />
