@@ -158,7 +158,7 @@ const SignIn = () => {
       if (searchParams.get("create")) {
         navigate("/creator/onboarding");
       } else if (response.data.data.user.role === "HOST") {
-        navigate("/dashboard");
+        navigate("/");
       } else {
         navigate("/discover");
       }

@@ -28,7 +28,7 @@ const Home = () => {
     {
       title: "Lowest Fee",
       description:
-        "Enjoy one of the lowest transaction fees in the industry—just 0.9%—so you keep more of your revenue and grow your events faster.",
+        "Enjoy one of the lowest transaction fees in the industry just 8.5% + 100 so you keep more of your revenue and grow your events faster.",
       image: "/piggybank.png",
     },
     {
