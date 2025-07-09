@@ -132,7 +132,7 @@ const Home = () => {
             />
             <div className="text-center md:text-left w-full md:w-1/2 z-[1] px-4 md:px-0">
               <div className="space-y-4">
-                <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold font-sansation">
+                <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold font-sansation" aria-label="CampusTix">
                   Campus Events
                 </h1>
                 <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-primary-300 font-sansation">
